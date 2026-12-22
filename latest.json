@@ -1,0 +1,20 @@
+{
+  "version": "0.3.1",
+  "notes": "Datum 0.3.1 - release notes: https://github.com/dexterity-admin/datum/releases/tag/v0.3.1",
+  "pub_date": "2026-12-22T06:57:55Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQm85cTVobWIwL1pXZFFrcXExOFJvQWNiVExOZzRHUnc4NXVyekhWLzdQSmJLdkUwK0FOV0JlT3paNEF2TTBYNXgzRm16ajhobmNwWDI5VEMyQXk5WVlIZnZYOW1YWkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIyNjM0CWZpbGU6RGF0dW1fMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xCkhLNU4yeEM0d2ZWT1ZZZ3VxMXFzWVA3VjJaQlF4NGRBVFM0bjViVWZENlNZTEp0dXNRcjRKSHc3cGNKN1hiUUFxNmdJU3dLU1YzWVhtUnZxYkF6ZUNnPT0K",
+      "url": "https://raw.githubusercontent.com/dexterity-admin/datum-site/updates/Datum-0.3.1-windows-x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQm85cTVobWIwL1pXZFFrcXExOFJvQWNiVExOZzRHUnc4NXVyekhWLzdQSmJLdkUwK0FOV0JlT3paNEF2TTBYNXgzRm16ajhobmNwWDI5VEMyQXk5WVlIZnZYOW1YWkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIyNjM0CWZpbGU6RGF0dW1fMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xCkhLNU4yeEM0d2ZWT1ZZZ3VxMXFzWVA3VjJaQlF4NGRBVFM0bjViVWZENlNZTEp0dXNRcjRKSHc3cGNKN1hiUUFxNmdJU3dLU1YzWVhtUnZxYkF6ZUNnPT0K",
+      "url": "https://raw.githubusercontent.com/dexterity-admin/datum-site/updates/Datum-0.3.1-windows-x64-setup.exe"
+    }
+  },
+  "android": {
+    "version": "0.3.1",
+    "url": "https://raw.githubusercontent.com/dexterity-admin/datum-site/updates/Datum-0.3.1-android.apk",
+    "signed": false
+  }
+}
